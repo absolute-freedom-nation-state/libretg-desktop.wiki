@@ -7,6 +7,10 @@ pwd
 cd ../../src
 mv testing testing.orig
 git clone https://github.com/google/googletest testing
+cd tools
+../../../gyp/gyp  --depth=. --generator-output=.. -Goutput_dir=../out tools.gyp --format=cmake
+cd ../../out/Default
+cp ../../src/tools/mac/symupload/minidump_upload.m ../../src/tools/linux/symupload/minidump_upload.m
 ```
 
 https://github.com/telegramdesktop/tdesktop/issues/4285
