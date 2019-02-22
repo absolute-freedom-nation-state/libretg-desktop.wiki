@@ -30,3 +30,7 @@ pwd
 pluma CMakeFiles/libtgvoip.dir/flags.make
 
 and add: `CXX_FLAGS = -std=c++11`
+
+More:
+
+`find ./ -type f -name CMakeLists.txt -exec sed -i 's/PULSE_LIBRARIES/PULSEAUDIO_LIBRARY/' {} \;`
