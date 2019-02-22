@@ -34,3 +34,5 @@ and add: `CXX_FLAGS = -std=c++11`
 More:
 
 `find ./ -type f -name CMakeLists.txt -exec sed -i 's/PULSE_LIBRARIES/PULSEAUDIO_LIBRARY/' {} \;`
+
+(advice from https://github.com/FreeRDP/FreeRDP/issues/418 )
