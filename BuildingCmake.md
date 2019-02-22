@@ -28,6 +28,7 @@ More:
 pwd
 /home/user/tbuild/tdesktop/out/Debug
 pluma CMakeFiles/libtgvoip.dir/flags.make
+```
 
 and add: `CXX_FLAGS = -std=c++11`
 
