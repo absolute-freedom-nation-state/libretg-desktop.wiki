@@ -32,6 +32,16 @@ pluma CMakeFiles/libtgvoip.dir/flags.make
 
 and add: `CXX_FLAGS = -std=c++11`
 
+Or better:
+
+`pluma CMakeLists.txt` 
+
+and after `project` line, add:
+
+`set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11")`
+
+(advice from https://stackoverflow.com/a/10087100/529442 )
+
 More:
 
 `find ./ -type f -name CMakeLists.txt -exec sed -i 's/PULSE_LIBRARIES/PULSEAUDIO_LIBRARY/' {} \;`
