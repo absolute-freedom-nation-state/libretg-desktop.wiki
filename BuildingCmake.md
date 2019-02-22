@@ -21,3 +21,12 @@ finally allowed me to bypass this issue.»
 
 https://github.com/telegramdesktop/tdesktop/issues/4285
 https://github.com/telegramdesktop/tdesktop/issues/4275
+
+More:
+
+```
+pwd
+/home/user/tbuild/tdesktop/out/Debug
+pluma CMakeFiles/libtgvoip.dir/flags.make
+
+and add: `CXX_FLAGS = -std=c++11`
