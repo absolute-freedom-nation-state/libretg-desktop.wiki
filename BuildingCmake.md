@@ -1,1 +1,1 @@
-git clone --recursive git@github.com:absolute-freedom-nation-state/libretg-desktop.git tdesktop
+`git clone --recursive git@github.com:absolute-freedom-nation-state/libretg-desktop.git tdesktop`
