@@ -13,5 +13,11 @@ cd ../../out/Default
 cp ../../src/tools/mac/symupload/minidump_upload.m ../../src/tools/linux/symupload/minidump_upload.m
 ```
 
+«[Add] `-std=c++11` to the flags file `Libraries/breakpad/out/Default/CMakeFiles/common.dir/flags.make` where …CXX_FLAGS looks like this:
+
+`CXX_FLAGS = -std=c++11`
+
+finally allowed me to bypass this issue.»
+
 https://github.com/telegramdesktop/tdesktop/issues/4285
 https://github.com/telegramdesktop/tdesktop/issues/4275
